@@ -1,0 +1,627 @@
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI;
+  background: radial-gradient(circle at top, #120d16, #0b0a10);
+  color: white;
+}
+/* =========================
+   GLASS EFFECT (CORE)
+========================= */
+.glass {
+  background: rgba(48, 20, 35, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================
+   AUTH PAGE
+========================= */
+.authPage {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.authBox {
+  width: 340px;
+  padding: 30px;
+  text-align: center;
+}
+
+.authBox h1 {
+  margin-bottom: 5px;
+}
+
+.authBox p {
+  color: #b3a6b0;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: #120d16;
+  color: white;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+/* button {
+  background: #301423;
+  border: none;
+  padding: 10px 14px;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #5b1f3a;
+  transform: translateY(-2px);
+} */
+button {
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(122, 42, 80, 0.4);
+}
+/* =========================
+   HEADER
+========================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 18px;
+  margin-bottom: 25px;
+
+  border-radius: 16px;
+
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+/* =========================
+   TIMER SECTION
+========================= */
+.timerBox {
+  text-align: center;
+  padding: 50px;
+  max-width: 420px;
+  margin: auto;
+  margin-bottom: 25px;
+  margin-top: 2rem;
+}
+
+.timerBox h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.btnRow {
+  margin-top: 15px;
+}
+
+.btnRow button {
+  margin: 0 5px;
+}
+
+/* =========================
+   INPUT + PRIORITY
+========================= */
+.inputBox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 10px;
+  background: #120d16;
+  color: white;
+  border: none;
+}
+
+.emptyChart {
+  text-align: center;
+  color: white;
+  opacity: 0.7;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.emptyChart h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.emptyChart p {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.chartBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 280px;
+  height: 260px;
+
+  margin: 20px auto;
+
+  border-radius: 20px;
+  padding: 10px;
+}
+/* .btnRowTop {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+} */
+
+.backBtn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.backBtn:hover {
+  transform: scale(1.05);
+   background: rgba(255, 80, 120, 0.12);
+}
+/* =========================
+   TASK LIST
+========================= */
+.taskList {
+  max-width: 700px;
+  margin: auto;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  margin: 10px 0;
+  transition: 0.2s;
+}
+
+.task:hover {
+  transform: scale(1.02);
+}
+
+/* priority styling */
+.task small {
+  color: #b3a6b0;
+  margin-left: 6px;
+}
+
+/* =========================
+   STATS GRID
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 800px;
+  margin: 30px auto;
+   
+}
+
+.card {
+  padding: 20px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   QUOTE BOX
+========================= */
+.quoteBox {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 18px;
+  text-align: center;
+  color: #b3a6b0;
+  font-style: italic;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timerBox {
+    padding: 30px;
+  }
+
+  .timerBox h1 {
+    font-size: 40px;
+  }
+
+  .inputBox {
+    flex-direction: column;
+  }
+}
+
+
+.app {
+  min-height: 100vh;
+  padding: 25px;
+  position: relative;
+  overflow-x: hidden;
+  background: radial-gradient(circle at top, #120d16, #0b0a10);
+}
+.app::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(202,166,255,0.15), transparent 70%);
+  top: -200px;
+  right: -200px;
+  filter: blur(60px);
+  animation: moveGlow 8s infinite alternate;
+}
+/* BACKGROUND GLOW ANIMATION */
+.bgGlow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #7a2a50, transparent);
+  top: -100px;
+  left: -100px;
+  filter: blur(80px);
+  animation: moveGlow 6s infinite alternate;
+}
+
+@keyframes moveGlow {
+  from { transform: translate(0,0); }
+  to { transform: translate(150px, 120px); }
+}
+
+.heroSection {
+  text-align: center;
+  margin-top: 22px;
+  padding: 90px 35px;
+  border-radius: 26px;
+
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(18px);
+
+  box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: hidden;
+  animation: floatCard 6s ease-in-out infinite;
+}
+/* subtle floating effect */
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* glowing border effect */
+.heroSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  padding: 1px;
+
+  background: linear-gradient(135deg, #7a2a50, transparent, #caa6ff);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  pointer-events: none;
+} 
+.heroSection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+/* TEXT */
+.heroSection h1 {
+  font-size: 38px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #fff, #caa6ff, #7a2a50);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 15px;
+}
+
+.heroSection p {
+  opacity: 0.75;
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* BUTTON */
+.startBtn {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #7a2a50, #301423);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(122, 42, 80, 0.4);
+
+  transition: all 0.3s ease;
+}
+
+.startBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 30px rgba(122, 42, 80, 0.6);
+}
+
+
+/* TIMER CARD */
+.timerCard {
+  margin-top: 30px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.timerCard h1 {
+  font-size: 50px;
+}
+
+.btnRow {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btnRow button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #301423;
+  color: white;
+  transition: 0.3s;
+}
+
+.btnRow button:hover {
+  transform: scale(1.05);
+}
+
+
+
+.logoutBtnRight {
+  margin-left: auto;
+  background: #301423;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #caa6ff;
+}
+.timerPage {
+  text-align: center;
+  margin-top: 60px;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.backBtn {
+  margin-top: 20px;
+  background: transparent;
+  border: 1px solid white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.quoteBox {
+  text-align: center;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 15px;
+  margin-left: 18rem;
+}
+
+
+
+.authBox,
+.heroSection,
+.timerBox {
+  animation: fadeUp 0.7s ease-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================
+   SECONDARY BUTTON (LOGOUT)
+========================= */
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  font-weight: 500;
+
+  transition: all 0.25s ease;
+
+  backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 80, 120, 0.12);
+  border-color: rgba(255, 80, 120, 0.35);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 80, 120, 0.15);
+}
+
+.btn-secondary:active {
+  transform: scale(0.98);
+}
+/* =========================
+   PRIMARY ACTION BUTTON (ADD)
+========================= */
+.btn-primary {
+  background: linear-gradient(135deg, #7a2a50, #301423);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  font-weight: 600;
+  letter-spacing: 0.3px;
+
+  transition: all 0.25s ease;
+
+  box-shadow: 0 6px 18px rgba(122, 42, 80, 0.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(122, 42, 80, 0.45);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.appNav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+.miniCards {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.miniCard {
+  padding: 12px;
+  flex: 1;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.miniCard:hover {
+  transform: translateY(-3px);
+}
+.logoutMini {
+  background: rgba(255,80,120,0.12);
+  border: 1px solid rgba(255,80,120,0.3);
+}
+
+
+
+
+.tag {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  color: #caa6ff;
+  margin-bottom: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+
+.features div {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+  color: rgba(255,255,255,0.7);
+  transition: 0.3s;
+}
+
+.features div:hover {
+  transform: translateY(-2px);
+  background: rgba(202,166,255,0.12);
+  color: white;
+}
